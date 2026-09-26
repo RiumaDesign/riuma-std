@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%" fill="none">
+  <rect width="1200" height="680" fill="#0B0C10"/>
+  <defs>
+    <pattern id="grid-s" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="680" fill="url(#grid-s)"/>
+
+  <!-- Console Frame -->
+  <rect x="80" y="60" width="1040" height="560" rx="10" fill="#111319" stroke="#232733"/>
+  <rect x="80" y="60" width="1040" height="50" rx="10" fill="#171A22"/>
+  <line x1="80" y1="110" x2="1120" y2="110" stroke="#232733"/>
+  <text x="110" y="92" fill="#EDEDED" font-family="monospace" font-size="13" font-weight="bold">SENTINELS // PCAP_PACKET_FORENSICS_CORE // INTERFACE: eth0</text>
+  <text x="960" y="92" fill="#EF4444" font-family="monospace" font-size="12">IDS STATUS: ALERT</text>
+
+  <!-- Left: Packet capture live stream -->
+  <rect x="110" y="135" width="620" height="455" rx="6" fill="#141720" stroke="#212532"/>
+  <text x="135" y="165" fill="#717684" font-family="monospace" font-size="11">TIMESTAMP | SRC IP:PORT → DST IP:PORT | PROTO | FLAGS | LEN</text>
+  <line x1="135" y1="180" x2="705" y2="180" stroke="#212532"/>
+
+  <!-- Packet lines -->
+  <text x="135" y="210" fill="#A5B4FC" font-family="monospace" font-size="12">14:02:11.402 192.168.1.104:49812 → 192.168.1.1:80 TCP [SYN] 64</text>
+  <text x="135" y="240" fill="#A5B4FC" font-family="monospace" font-size="12">14:02:11.403 192.168.1.104:49813 → 192.168.1.1:443 TCP [SYN] 64</text>
+  <text x="135" y="270" fill="#EF4444" font-family="monospace" font-size="12">14:02:11.404 192.168.1.104:49814 → 192.168.1.1:22 TCP [SYN] 64 [!ALERT]</text>
+  <text x="135" y="300" fill="#EF4444" font-family="monospace" font-size="12">14:02:11.405 192.168.1.104:49815 → 192.168.1.1:21 TCP [SYN] 64 [!ALERT]</text>
+  <text x="135" y="330" fill="#34D399" font-family="monospace" font-size="12">14:02:11.410 192.168.1.1:80 → 192.168.1.104:49812 TCP [SYN, ACK] 64</text>
+  <text x="135" y="360" fill="#FBBF24" font-family="monospace" font-size="12">14:02:11.411 192.168.1.104:49812 → 192.168.1.1:80 TCP [RST] 54 [STEALTH SCAN]</text>
+  <text x="135" y="390" fill="#A5B4FC" font-family="monospace" font-size="12">14:02:11.450 192.168.1.55:53 → 1.1.1.1:53 UDP DNS Query [Entropy: 2.1]</text>
+  <text x="135" y="420" fill="#EF4444" font-family="monospace" font-size="12">14:02:11.490 192.168.1.88:137 → 255.255.255.255 NBNS Query [Spoof Detected]</text>
+
+  <!-- Flow timeline graph at bottom -->
+  <rect x="135" y="460" width="570" height="110" rx="4" fill="#0E1016" stroke="#1D212C"/>
+  <text x="155" y="485" fill="#717684" font-family="monospace" font-size="11">PORTSCAN BURST SIGNATURE ANALYSIS</text>
+  <path d="M 155 540 L 220 540 L 260 540 L 300 500 L 330 490 L 360 505 L 390 540 L 520 540 L 680 540" fill="none" stroke="#EF4444" stroke-width="2.5"/>
+
+  <!-- Right: Conversation Topology Graph & Heuristics -->
+  <rect x="755" y="135" width="335" height="455" rx="6" fill="#141720" stroke="#212532"/>
+  <text x="780" y="165" fill="#EDEDED" font-family="sans-serif" font-size="14" font-weight="600">Incident Forensics</text>
+
+  <rect x="780" y="185" width="285" height="90" rx="6" fill="#201115" stroke="#4C1D24"/>
+  <text x="800" y="210" fill="#F87171" font-family="monospace" font-size="12" font-weight="bold">SYN STEALTH SWEEP DETECTED</text>
+  <text x="800" y="235" fill="#D1D5DB" font-family="sans-serif" font-size="12">Host 192.168.1.104 probed 120 privileged ports across 3.2 seconds.</text>
+
+  <!-- Network Map Nodes -->
+  <rect x="780" y="295" width="285" height="175" rx="6" fill="#0F1117" stroke="#1F232E"/>
+  <circle cx="830" cy="380" r="18" fill="#1E2330" stroke="#EF4444" stroke-width="2"/>
+  <text x="830" y="384" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10">SRC</text>
+
+  <line x1="848" y1="380" x2="980" y2="350" stroke="#EF4444" stroke-dasharray="3 3"/>
+  <line x1="848" y1="380" x2="980" y2="410" stroke="#EF4444" stroke-dasharray="3 3"/>
+
+  <circle cx="1000" cy="350" r="16" fill="#1E2330" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1000" y="354" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9">GW</text>
+
+  <circle cx="1000" cy="410" r="16" fill="#1E2330" stroke="#34D399" stroke-width="1.5"/>
+  <text x="1000" y="414" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9">SRV</text>
+
+  <text x="780" y="505" fill="#717684" font-family="monospace" font-size="11">MITIGATION DIRECTIVE:</text>
+  <text x="780" y="525" fill="#EDEDED" font-family="monospace" font-size="11">iptables -A INPUT -s 192.168.1.104 -j DROP</text>
+</svg>

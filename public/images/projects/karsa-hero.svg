@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%" fill="none">
+  <rect width="1200" height="680" fill="#0C0E0D"/>
+  <defs>
+    <pattern id="grid-k" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="680" fill="url(#grid-k)"/>
+
+  <!-- Field Telemetry Window -->
+  <rect x="80" y="60" width="1040" height="560" rx="12" fill="#121614" stroke="#212A24"/>
+  <rect x="80" y="60" width="1040" height="50" rx="12" fill="#18201C"/>
+  <line x1="80" y1="110" x2="1120" y2="110" stroke="#212A24"/>
+  <text x="110" y="92" fill="#EDEDED" font-family="monospace" font-size="13" font-weight="bold">KARSA_AGRO // LORAWAN_NODE_09 // 915MHZ_UPLINK</text>
+  <circle cx="1060" cy="85" r="4.5" fill="#10B981"/>
+  <text x="1075" y="90" fill="#10B981" font-family="monospace" font-size="12">ONLINE</text>
+
+  <!-- Left: Sensor Array Readouts -->
+  <rect x="110" y="135" width="480" height="455" rx="8" fill="#151C17" stroke="#233027"/>
+  <text x="135" y="170" fill="#A7F3D0" font-family="monospace" font-size="12">SOIL &amp; CANOPY MICROCLIMATE SENSORS</text>
+
+  <!-- Metric 1: Soil Moisture -->
+  <rect x="135" y="195" width="200" height="110" rx="6" fill="#1B261F" stroke="#2A3D31"/>
+  <text x="155" y="222" fill="#6EE7B7" font-family="monospace" font-size="11">VOLUMETRIC WATER</text>
+  <text x="155" y="270" fill="#FFFFFF" font-family="monospace" font-size="34" font-weight="bold">38.4 <tspan font-size="14" fill="#6EE7B7">%</tspan></text>
+
+  <!-- Metric 2: EC -->
+  <rect x="355" y="195" width="200" height="110" rx="6" fill="#1B261F" stroke="#2A3D31"/>
+  <text x="375" y="222" fill="#6EE7B7" font-family="monospace" font-size="11">ELECTRICAL COND.</text>
+  <text x="375" y="270" fill="#FFFFFF" font-family="monospace" font-size="34" font-weight="bold">1.42 <tspan font-size="14" fill="#6EE7B7">mS/cm</tspan></text>
+
+  <!-- Metric 3: Ambient Temp -->
+  <rect x="135" y="325" width="200" height="110" rx="6" fill="#1B261F" stroke="#2A3D31"/>
+  <text x="155" y="352" fill="#6EE7B7" font-family="monospace" font-size="11">CANOPY TEMP</text>
+  <text x="155" y="400" fill="#FFFFFF" font-family="monospace" font-size="34" font-weight="bold">26.8 <tspan font-size="14" fill="#6EE7B7">°C</tspan></text>
+
+  <!-- Metric 4: Battery -->
+  <rect x="355" y="325" width="200" height="110" rx="6" fill="#1B261F" stroke="#2A3D31"/>
+  <text x="375" y="352" fill="#6EE7B7" font-family="monospace" font-size="11">SOLAR / BATTERY</text>
+  <text x="375" y="400" fill="#10B981" font-family="monospace" font-size="34" font-weight="bold">4.18 <tspan font-size="14" fill="#6EE7B7">V</tspan></text>
+
+  <text x="135" y="480" fill="#9CA3AF" font-family="monospace" font-size="12">LORA RSSI: -92 dBm · SNR: +8.5 dB · SF: 7</text>
+  <text x="135" y="505" fill="#9CA3AF" font-family="monospace" font-size="12">SAMPLING CYCLE: 10 MIN DEEP SLEEP (12uA CURRENT)</text>
+  <text x="135" y="530" fill="#34D399" font-family="monospace" font-size="12">IRRIGATION STATUS: SOIL SATURATION OPTIMAL</text>
+
+  <!-- Right: 7-day soil curve -->
+  <rect x="620" y="135" width="470" height="455" rx="8" fill="#151C17" stroke="#233027"/>
+  <text x="645" y="170" fill="#EDEDED" font-family="sans-serif" font-size="14" font-weight="600">Soil Moisture &amp; Precipitation Cycle</text>
+  <rect x="645" y="195" width="420" height="365" rx="6" fill="#0E1310" stroke="#1C271F"/>
+  <path d="M 645 420 Q 720 310 790 400 T 890 320 T 990 440 T 1065 390" fill="none" stroke="#10B981" stroke-width="2.5"/>
+</svg>

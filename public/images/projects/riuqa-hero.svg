@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%" fill="none">
+  <rect width="1200" height="680" fill="#0C0D0E"/>
+  <!-- Subtle architectural grid -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2024"/>
+      <stop offset="100%" stop-color="#111215"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="680" fill="url(#grid)"/>
+
+  <!-- Window Frame -->
+  <rect x="80" y="60" width="1040" height="560" rx="12" fill="url(#glow)" stroke="#26282E" stroke-width="1"/>
+  
+  <!-- Window Header -->
+  <line x1="80" y1="120" x2="1120" y2="120" stroke="#26282E" stroke-width="1"/>
+  <circle cx="115" cy="90" r="5" fill="#383A42"/>
+  <circle cx="135" cy="90" r="5" fill="#383A42"/>
+  <circle cx="155" cy="90" r="5" fill="#383A42"/>
+  <text x="200" y="94" fill="#8E929E" font-family="monospace" font-size="13">RIUQA_CORE // AST_LEXER_V2.6 // TARGET: REPOSITORY_INSPECT</text>
+  <rect x="1000" y="78" width="90" height="24" rx="4" fill="#1C1E24" stroke="#2D3039"/>
+  <text x="1045" y="94" text-anchor="middle" fill="#A0A5B5" font-family="monospace" font-size="11">GRADE: A+</text>
+
+  <!-- Left Sidebar: AST Node Inspector -->
+  <rect x="110" y="145" width="280" height="445" rx="8" fill="#15161A" stroke="#26282E"/>
+  <text x="135" y="175" fill="#EDEDED" font-family="monospace" font-size="12" font-weight="bold">SYNTAX HIERARCHY</text>
+  <line x1="135" y1="190" x2="365" y2="190" stroke="#26282E"/>
+  
+  <text x="135" y="220" fill="#717684" font-family="monospace" font-size="12">├── Module [ast.Module]</text>
+  <text x="135" y="248" fill="#717684" font-family="monospace" font-size="12">│   ├── FunctionDef: evaluate_smell</text>
+  <text x="135" y="276" fill="#A5B4FC" font-family="monospace" font-size="12">│   │   ├── args (5 params)</text>
+  <text x="135" y="304" fill="#717684" font-family="monospace" font-size="12">│   │   ├── IfExp [Cyclomatic: 3]</text>
+  <text x="135" y="332" fill="#34D399" font-family="monospace" font-size="12">│   │   └── Return [Type: ResultObject]</text>
+  <text x="135" y="360" fill="#717684" font-family="monospace" font-size="12">│   └── ClassDef: QualityPipeline</text>
+  <text x="135" y="388" fill="#717684" font-family="monospace" font-size="12">│       ├── Method: traverse_nodes</text>
+  <text x="135" y="416" fill="#FBBF24" font-family="monospace" font-size="12">│       │   └── Halstead Volume: 84.2</text>
+  <text x="135" y="444" fill="#717684" font-family="monospace" font-size="12">│       └── Method: export_markdown</text>
+
+  <!-- Center-Right: Metrics Radar & Health Dashboard -->
+  <rect x="415" y="145" width="675" height="240" rx="8" fill="#15161A" stroke="#26282E"/>
+  <text x="445" y="180" fill="#EDEDED" font-family="sans-serif" font-size="15" font-weight="600">Static Code Health Overview</text>
+  <text x="445" y="200" fill="#888E9E" font-family="sans-serif" font-size="13">Parsed 1,842 lines of Python in 420ms · 0 syntax violations</text>
+
+  <!-- Metric Badges -->
+  <rect x="445" y="225" width="140" height="70" rx="6" fill="#1A1C22" stroke="#2A2D37"/>
+  <text x="465" y="250" fill="#717684" font-family="monospace" font-size="11">MAINTAINABILITY</text>
+  <text x="465" y="280" fill="#34D399" font-family="sans-serif" font-size="22" font-weight="700">94.8<tspan font-size="13" fill="#717684">/100</tspan></text>
+
+  <rect x="605" y="225" width="140" height="70" rx="6" fill="#1A1C22" stroke="#2A2D37"/>
+  <text x="625" y="250" fill="#717684" font-family="monospace" font-size="11">CYCLOMATIC</text>
+  <text x="625" y="280" fill="#EDEDED" font-family="sans-serif" font-size="22" font-weight="700">4.2 <tspan font-size="12" fill="#34D399">LOW</tspan></text>
+
+  <rect x="765" y="225" width="140" height="70" rx="6" fill="#1A1C22" stroke="#2A2D37"/>
+  <text x="785" y="250" fill="#717684" font-family="monospace" font-size="11">CODE SMELLS</text>
+  <text x="785" y="280" fill="#EDEDED" font-family="sans-serif" font-size="22" font-weight="700">2 <tspan font-size="12" fill="#FBBF24">MINOR</tspan></text>
+
+  <rect x="925" y="225" width="140" height="70" rx="6" fill="#1A1C22" stroke="#2A2D37"/>
+  <text x="945" y="250" fill="#717684" font-family="monospace" font-size="11">TEST COVERAGE</text>
+  <text x="945" y="280" fill="#34D399" font-family="sans-serif" font-size="22" font-weight="700">92%</text>
+
+  <!-- Bottom Panel: Heuristic Refactor Suggestion -->
+  <rect x="415" y="405" width="675" height="185" rx="8" fill="#15161A" stroke="#26282E"/>
+  <text x="445" y="435" fill="#A5B4FC" font-family="monospace" font-size="12">AI_REFACTOR_ADVISOR // PROMPT_RULE_AST_04</text>
+  <rect x="445" y="450" width="615" height="115" rx="4" fill="#0F1013" stroke="#22252C"/>
+  <text x="465" y="480" fill="#9CA3AF" font-family="monospace" font-size="12">- def process_order_payload(data, flags, db, config): # 4 params exceeds threshold (3)</text>
+  <text x="465" y="505" fill="#34D399" font-family="monospace" font-size="12">+ @dataclass class OrderContext: ...</text>
+  <text x="465" y="530" fill="#34D399" font-family="monospace" font-size="12">+ def process_order_payload(ctx: OrderContext): # Refactored into unified context</text>
+</svg>

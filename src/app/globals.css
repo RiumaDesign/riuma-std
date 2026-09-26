@@ -1,26 +1,74 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #FAF9F6;
+  --bg-secondary: #F3F2EE;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F8F7F4;
+  --border-subtle: rgba(18, 18, 18, 0.08);
+  --border-strong: rgba(18, 18, 18, 0.16);
+  --text-primary: #121212;
+  --text-secondary: #575757;
+  --text-muted: #8A8A8E;
+  --accent: #121212;
+  --accent-contrast: #FFFFFF;
+  --code-bg: #EFEFEA;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+[data-theme="dark"],
+.dark {
+  --bg-primary: #0C0D0E;
+  --bg-secondary: #131417;
+  --bg-card: #16181C;
+  --bg-card-hover: #1C1E23;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text-primary: #EDEDED;
+  --text-secondary: #A0A0A5;
+  --text-muted: #6E6E73;
+  --accent: #EDEDED;
+  --accent-contrast: #0C0D0E;
+  --code-bg: #1B1D22;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background-color 250ms ease, color 250ms ease;
+  overflow-x: hidden;
+}
+
+/* Custom editorial selection */
+::selection {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 1.5px solid var(--text-primary);
+  outline-offset: 3px;
 }

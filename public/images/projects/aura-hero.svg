@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%" fill="none">
+  <rect width="1200" height="680" fill="#FAF9F6"/>
+  <defs>
+    <pattern id="grid-a" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#121212" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="680" fill="url(#grid-a)"/>
+
+  <!-- Editorial Poster Border -->
+  <rect x="70" y="50" width="1060" height="580" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1"/>
+
+  <!-- Top Metadata Header -->
+  <text x="110" y="95" fill="#121212" font-family="sans-serif" font-size="20" font-weight="800" letter-spacing="1">AURA DESIGN SYSTEM</text>
+  <text x="110" y="118" fill="#71717A" font-family="monospace" font-size="12">SWISS EDITORIAL SYSTEM // TAILWIND V4 TOKEN PRIMITIVES</text>
+  <line x1="110" y1="135" x2="1090" y2="135" stroke="#E5E5E5"/>
+
+  <!-- Left: Modular Typography Scale -->
+  <rect x="110" y="160" width="460" height="430" fill="#FAFAFA" stroke="#EEEEEE"/>
+  <text x="135" y="195" fill="#71717A" font-family="monospace" font-size="11">TYPOGRAPHIC MODULAR SCALE (1.250 - MAJOR THIRD)</text>
+
+  <text x="135" y="240" fill="#121212" font-family="sans-serif" font-size="36" font-weight="700">Display 01 · 36px</text>
+  <text x="135" y="280" fill="#121212" font-family="sans-serif" font-size="28" font-weight="600">Heading 02 · 28px</text>
+  <text x="135" y="315" fill="#121212" font-family="sans-serif" font-size="20" font-weight="500">Subheading 03 · 20px</text>
+  <text x="135" y="350" fill="#3F3F46" font-family="sans-serif" font-size="16">Body regular. Crafted with generous tracking, legible line heights, and uncompromising focus on reading comfort.</text>
+  <text x="135" y="410" fill="#71717A" font-family="monospace" font-size="13">MONOSPACE TELEMETRY 13PX // CODE_BLOCK_SPEC_400</text>
+
+  <!-- Right: Component Palette & Layout Grid -->
+  <rect x="600" y="160" width="490" height="430" fill="#FAFAFA" stroke="#EEEEEE"/>
+  <text x="625" y="195" fill="#71717A" font-family="monospace" font-size="11">NEUTRAL DUAL-MODE PALETTE</text>
+
+  <!-- Swatches -->
+  <rect x="625" y="215" width="80" height="60" rx="4" fill="#0C0D0E"/>
+  <text x="625" y="295" fill="#121212" font-family="monospace" font-size="10">#0C0D0E (Obsidian)</text>
+
+  <rect x="720" y="215" width="80" height="60" rx="4" fill="#181A20"/>
+  <text x="720" y="295" fill="#121212" font-family="monospace" font-size="10">#181A20 (Charcoal)</text>
+
+  <rect x="815" y="215" width="80" height="60" rx="4" fill="#71717A"/>
+  <text x="815" y="295" fill="#121212" font-family="monospace" font-size="10">#71717A (Zinc)</text>
+
+  <rect x="910" y="215" width="80" height="60" rx="4" fill="#FAF9F6" stroke="#E5E5E5"/>
+  <text x="910" y="295" fill="#121212" font-family="monospace" font-size="10">#FAF9F6 (Paper)</text>
+
+  <!-- Interactive Button Primitives -->
+  <text x="625" y="340" fill="#71717A" font-family="monospace" font-size="11">BUTTON &amp; TAG PRIMITIVES</text>
+  
+  <rect x="625" y="360" width="130" height="40" rx="3" fill="#121212"/>
+  <text x="690" y="385" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">Action Solid</text>
+
+  <rect x="770" y="360" width="130" height="40" rx="3" fill="#FFFFFF" stroke="#121212" stroke-width="1.2"/>
+  <text x="835" y="385" text-anchor="middle" fill="#121212" font-family="sans-serif" font-size="12" font-weight="600">Action Outline</text>
+
+  <rect x="915" y="360" width="130" height="40" rx="3" fill="#F4F4F5"/>
+  <text x="980" y="385" text-anchor="middle" fill="#52525B" font-family="sans-serif" font-size="12" font-weight="500">Action Subtle</text>
+
+  <!-- Spec sheet microprint -->
+  <text x="625" y="445" fill="#71717A" font-family="monospace" font-size="11">ACCESSIBILITY: WCAG 2.1 AAA CONTRAST RATIO > 7.1:1</text>
+  <text x="625" y="470" fill="#71717A" font-family="monospace" font-size="11">CONTAINER: 12-COLUMN SUBDIVIDED EDITORIAL GRID</text>
+  <text x="625" y="495" fill="#71717A" font-family="monospace" font-size="11">MOTION TOKENS: 240MS EASE-OUT [REDUCED-MOTION SAFE]</text>
+</svg>

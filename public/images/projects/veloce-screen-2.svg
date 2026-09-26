@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%" fill="none">
+  <rect width="1000" height="580" fill="#111216"/>
+  <rect x="40" y="40" width="920" height="500" rx="8" fill="#16181F" stroke="#252834"/>
+  <text x="70" y="80" fill="#EDEDED" font-family="monospace" font-size="14" font-weight="bold">VELOCE POS // MULTI-OUTLET INVENTORY TRANSFERS</text>
+  <line x1="70" y1="100" x2="930" y2="100" stroke="#252834"/>
+
+  <!-- Warehouse Table Grid -->
+  <rect x="70" y="125" width="860" height="380" fill="#13141B" stroke="#232632"/>
+  <text x="95" y="160" fill="#717684" font-family="monospace" font-size="11">SKU | PRODUCT NAME | CENTRAL HUB | OUTLET 01 | OUTLET 02 | REORDER</text>
+  <line x1="95" y1="175" x2="895" y2="175" stroke="#232632"/>
+
+  <text x="95" y="210" fill="#EDEDED" font-family="monospace" font-size="12">SKU-CF-092 | Filter Roast 250g | 340 units | 42 units | 18 units | NORMAL</text>
+  <text x="95" y="245" fill="#EDEDED" font-family="monospace" font-size="12">SKU-MT-114 | Ceremonial Matcha | 180 units | 18 units | 4 units | REORDER DUE</text>
+  <text x="95" y="280" fill="#EDEDED" font-family="monospace" font-size="12">SKU-CB-305 | Cold Brew Concentrate | 95 units | 8 units | 2 units | LOW CRITICAL</text>
+  <text x="95" y="315" fill="#EDEDED" font-family="monospace" font-size="12">SKU-BK-008 | Croissant Dough Box | 120 units | 24 units | 15 units | NORMAL</text>
+  <text x="95" y="350" fill="#EDEDED" font-family="monospace" font-size="12">SKU-PM-401 | 80mm Thermal Paper Rolls | 450 rolls | 30 rolls | 25 rolls | HEALTHY</text>
+
+  <rect x="95" y="420" width="220" height="45" rx="4" fill="#1E232F" stroke="#31394D"/>
+  <text x="205" y="448" text-anchor="middle" fill="#38BDF8" font-family="sans-serif" font-size="12" font-weight="600">+ Dispatch Transfer Slip</text>
+</svg>

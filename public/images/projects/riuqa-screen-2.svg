@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%" fill="none">
+  <rect width="1000" height="580" fill="#101115"/>
+  <rect x="40" y="40" width="920" height="500" rx="8" fill="#15171E" stroke="#252834"/>
+  <text x="70" y="80" fill="#EDEDED" font-family="monospace" font-size="14" font-weight="bold">RIUQA // AUTOMATED AST REFACTORING DIFF</text>
+  <line x1="70" y1="100" x2="930" y2="100" stroke="#252834"/>
+
+  <!-- Left: Original Monolith -->
+  <rect x="70" y="120" width="420" height="390" fill="#121319" stroke="#232632"/>
+  <text x="90" y="150" fill="#EF4444" font-family="monospace" font-size="12">ORIGINAL MONOLITHIC FUNCTION [CYCLOMATIC: 14]</text>
+  <text x="90" y="180" fill="#717684" font-family="monospace" font-size="11">def handle_customer_billing(order_id, user_id, ...):</text>
+  <text x="90" y="205" fill="#717684" font-family="monospace" font-size="11">    if not user_id:</text>
+  <text x="90" y="230" fill="#717684" font-family="monospace" font-size="11">        raise InvalidUserError()</text>
+  <text x="90" y="255" fill="#717684" font-family="monospace" font-size="11">    if is_promo and not is_expired:</text>
+  <text x="90" y="280" fill="#717684" font-family="monospace" font-size="11">        for item in cart_items:</text>
+  <text x="90" y="305" fill="#717684" font-family="monospace" font-size="11">            apply_discount(item)</text>
+  <text x="90" y="330" fill="#717684" font-family="monospace" font-size="11">    # 120 additional lines nested</text>
+
+  <!-- Right: Decomposed Modular AST Result -->
+  <rect x="510" y="120" width="420" height="390" fill="#121319" stroke="#232632"/>
+  <text x="530" y="150" fill="#34D399" font-family="monospace" font-size="12">PROPOSED MODULAR DECOMPOSITION [CYCLOMATIC: 2]</text>
+  <text x="530" y="180" fill="#34D399" font-family="monospace" font-size="11">class BillingCoordinator:</text>
+  <text x="530" y="205" fill="#EDEDED" font-family="monospace" font-size="11">    def execute(self, ctx: BillingContext):</text>
+  <text x="530" y="230" fill="#EDEDED" font-family="monospace" font-size="11">        self.validate_user(ctx.user)</text>
+  <text x="530" y="255" fill="#EDEDED" font-family="monospace" font-size="11">        self.discount_engine.apply(ctx.cart)</text>
+  <text x="530" y="280" fill="#EDEDED" font-family="monospace" font-size="11">        return self.ledger.commit(ctx)</text>
+  <text x="530" y="330" fill="#A5B4FC" font-family="monospace" font-size="11">BENEFITS: 100% UNIT TESTABLE, ISOLATED MOCKS</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%" fill="none">
+  <rect width="1000" height="580" fill="#0D0E12"/>
+  <rect x="40" y="40" width="920" height="500" rx="8" fill="#13151D" stroke="#232733"/>
+  <text x="70" y="80" fill="#EDEDED" font-family="monospace" font-size="14" font-weight="bold">SMART ENERGY METER // GRAFANA TIME-SERIES VISUALIZER</text>
+  <line x1="70" y1="100" x2="930" y2="100" stroke="#232733"/>
+
+  <!-- Waveform Inspector -->
+  <rect x="70" y="125" width="860" height="230" fill="#0B0C10" stroke="#1D212B"/>
+  <text x="95" y="155" fill="#717684" font-family="monospace" font-size="11">INFLUXDB FLUX QUERY: v.timeRangeStart, filter(_measurement == "power_telemetry")</text>
+  <path d="M 95 300 Q 180 180 250 250 T 400 200 T 550 270 T 700 190 T 850 230 T 925 210" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+
+  <!-- Stat indicators -->
+  <rect x="70" y="380" width="270" height="120" fill="#181B24" stroke="#2A2F3E"/>
+  <text x="95" y="415" fill="#717684" font-family="monospace" font-size="11">PEAK SURGE (KW)</text>
+  <text x="95" y="460" fill="#F87171" font-family="monospace" font-size="28" font-weight="bold">3.42 KW</text>
+
+  <rect x="365" y="380" width="270" height="120" fill="#181B24" stroke="#2A2F3E"/>
+  <text x="390" y="415" fill="#717684" font-family="monospace" font-size="11">AVERAGE POWER FACTOR</text>
+  <text x="390" y="460" fill="#34D399" font-family="monospace" font-size="28" font-weight="bold">0.97 PF</text>
+
+  <rect x="660" y="380" width="270" height="120" fill="#181B24" stroke="#2A2F3E"/>
+  <text x="685" y="415" fill="#717684" font-family="monospace" font-size="11">ESTIMATED MONTHLY BILL</text>
+  <text x="685" y="460" fill="#EDEDED" font-family="monospace" font-size="24" font-weight="bold">Rp 312.400</text>
+</svg>

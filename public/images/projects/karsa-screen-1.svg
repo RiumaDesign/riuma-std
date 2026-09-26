@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%" fill="none">
+  <rect width="1000" height="580" fill="#0E1210"/>
+  <rect x="40" y="40" width="920" height="500" rx="8" fill="#131915" stroke="#212C24"/>
+  <text x="70" y="80" fill="#EDEDED" font-family="monospace" font-size="14" font-weight="bold">KARSA AGRO // MICROCLIMATE &amp; BATTERY RESERVE</text>
+  <line x1="70" y1="100" x2="930" y2="100" stroke="#212C24"/>
+
+  <!-- Battery & Solar Curve -->
+  <rect x="70" y="125" width="860" height="240" fill="#0C100E" stroke="#1D2720"/>
+  <text x="95" y="155" fill="#6EE7B7" font-family="monospace" font-size="11">72-HOUR SOLAR HARVESTING PROFILE (LIFEPO4 CELLS)</text>
+  <path d="M 95 320 Q 180 190 280 290 T 480 200 T 680 300 T 880 210 T 925 240" fill="none" stroke="#10B981" stroke-width="2.5"/>
+
+  <!-- Station Summary -->
+  <rect x="70" y="390" width="860" height="110" fill="#151D18" stroke="#223026"/>
+  <text x="95" y="425" fill="#A7F3D0" font-family="monospace" font-size="12">FIELD PROTOTYPE STATION #09 REPORT</text>
+  <text x="95" y="455" fill="#9CA3AF" font-family="sans-serif" font-size="13">Zero manual recharges needed over 180 days of field deployment. Modbus soil probes maintained linear calibration without signal drift.</text>
+</svg>
