@@ -129,6 +129,16 @@ Complies with Section 7–9 of specification:
 
 ### Run Locally
 ```bash
+# Clone repository
+git clone https://github.com/RiumaDesign/riuma-std.git
+cd riuma-std
+
+# Install dependencies
+npm install
+
+# Optional: configure GitHub API credentials
+cp .env.example .env.local
+
 # Run the development server
 npm run dev
 
@@ -147,4 +157,4 @@ Easily deployed to [Vercel](https://vercel.com) or any Node.js container with ze
 ## 6. License & Credits
 
 Designed and engineered for **Slamet Rifaudin** — **RIUMA STD**.  
-© 2026 Riuma STD. Built with intention.
+Licensed under the [MIT License](LICENSE). © 2026 Slamet Rifaudin (Riuma Design). Built with intention.
